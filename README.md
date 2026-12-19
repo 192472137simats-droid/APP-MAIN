@@ -1,5 +1,19 @@
 # ResearchAdvisorLM
 
+Python / FastAPI · C++17 · OpenAlex · PyMuPDF · Kotlin / Android
+
+**Quick links:** [Run locally](#run-locally) · [C++ integration](#run-the-integrated-python--c-app) · [API](#api) · [Evaluation and limitations](#known-limitations)
+
+## Demo walkthrough
+
+1. Start the FastAPI server using the local setup below, with an LLM provider key configured.
+2. Upload a digital research-paper PDF and review its structured summary, methodology and extracted gaps.
+3. Run literature grounding to examine related publications and the evidence behind each gap verdict.
+4. Ask a paper-specific question, compare two papers and export a Markdown, PDF or DOCX report.
+
+**Evaluation:** The [evaluation harness](eval/) measures extraction, summary faithfulness, gap precision and grounding quality. The current documented benchmark covers two papers, so results are preliminary rather than a general accuracy claim. [Tests](tests/) and [deployment configuration](railway.json) are included.
+
+
 > **Integrated C++ mode:** the original Python app remains the main application,
 > preserving its complete multi-section interface, APIs, accounts, library,
 > literature grounding, discovery, chat, comparisons, and exports. The local C++
